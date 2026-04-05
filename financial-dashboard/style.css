@@ -1,0 +1,136 @@
+body {
+  font-family: 'Segoe UI', sans-serif;
+  margin: 0;
+  padding: 20px;
+  background: #f4f6f9;
+  transition: 0.3s;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.controls {
+  display: flex;
+  gap: 10px;
+}
+
+.cards {
+  display: flex;
+  gap: 20px;
+  margin: 20px 0;
+}
+
+.card {
+  flex: 1;
+  padding: 20px;
+  border-radius: 12px;
+  color: white;
+  font-size: 18px;
+  font-weight: bold;
+}
+
+.balance {
+  background: linear-gradient(135deg, #4facfe, #00f2fe);
+}
+
+.income {
+  background: linear-gradient(135deg, #43e97b, #38f9d7);
+}
+
+.expense {
+  background: linear-gradient(135deg, #fa709a, #fee140);
+}
+
+/* UPDATED CHARTS */
+.charts {
+  display: flex;
+  gap: 20px;
+  margin: 20px 0;
+}
+
+.chart-box {
+  width: 48%;
+  height: 280px;
+  background: white;
+  padding: 15px;
+  border-radius: 10px;
+}
+
+.chart-box canvas {
+  width: 100% !important;
+  height: 100% !important;
+}
+
+.filters {
+  margin: 20px 0;
+  display: flex;
+  gap: 10px;
+}
+
+input, select {
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+}
+
+table {
+  width: 100%;
+  background: white;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+th {
+  background: #333;
+  color: white;
+}
+
+th, td {
+  padding: 12px;
+  text-align: center;
+}
+
+tr:hover {
+  background: #f1f1f1;
+}
+
+button {
+  padding: 6px 10px;
+  border: none;
+  border-radius: 6px;
+  background: #ff4d4d;
+  color: white;
+  cursor: pointer;
+}
+
+.insights {
+  margin-top: 20px;
+  padding: 15px;
+  background: #fff;
+  border-radius: 10px;
+}
+
+.dark {
+  background: #1e1e2f;
+  color: white;
+}
+
+.dark table {
+  background: #2a2a3d;
+}
+
+.dark th {
+  background: #444;
+}
+@media (max-width: 768px) {
+  .cards, .charts {
+    flex-direction: column;
+  }
+
+  .chart-box {
+    width: 100%;
+  }
+}
